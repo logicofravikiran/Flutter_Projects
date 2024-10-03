@@ -59,6 +59,7 @@ class _SpaceParameters extends State {
           }
           setState(() {});
         },
+        child: const Icon(Icons.arrow_forward),
       ),
     );
   }
