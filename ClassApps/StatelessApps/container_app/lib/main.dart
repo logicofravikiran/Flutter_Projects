@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
           child: Container(
             width: 200,
             height: 200,
-            color: Colors.amber,
+            color: Colors.teal,
           ),
         ),
       ),

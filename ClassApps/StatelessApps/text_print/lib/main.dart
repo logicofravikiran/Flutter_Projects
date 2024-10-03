@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
       appBar: AppBar(
         title: const Text("Text Printer"),
         centerTitle: true,
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.blue  ,
       ),
       body: const Center(
         child: Text("Flutter Devloper"),

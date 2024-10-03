@@ -1,8 +1,9 @@
 import 'package:first_demmo/InstaStories.dart';
+import 'package:first_demmo/MultipleRows.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const Instastories());
+  runApp(const MultiRows());
 }
 
 class MainApp extends StatelessWidget {

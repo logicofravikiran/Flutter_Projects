@@ -88,7 +88,8 @@ class MyApp extends StatelessWidget {
                     Container(
                       width: 100,
                       height: 40,
-                      color: const Color.fromARGB(255, 52, 63, 69),
+                      color: const Color.fromARGB(255, 136, 124, 119),
+                      alignment: Alignment.center,
                       child: const Text(
                         "Bharat",
                         style: TextStyle(color: Colors.white),
@@ -97,12 +98,22 @@ class MyApp extends StatelessWidget {
                     Container(
                       width: 170,
                       height: 40,
-                      color: const Color.fromARGB(255, 52, 63, 69),
+                      color: const Color.fromARGB(255, 96, 81, 76),
+                      alignment: Alignment.center,
+                      child: const Text(
+                        "Mata",
+                        style: TextStyle(color: Colors.white),
+                      ),
                     ),
                     Container(
                       width: 240,
                       height: 40,
-                      color: const Color.fromARGB(255, 52, 63, 69),
+                      color: const Color.fromARGB(255, 63, 53, 50),
+                      alignment: Alignment.center,
+                      child: const Text(
+                        "ki Jay",
+                        style: TextStyle(color: Colors.white),
+                      ),
                     ),
                   ],
                 ),

@@ -1,5 +1,4 @@
 import "package:flutter/material.dart";
-import "package:flutter/widgets.dart";
 
 void main() {
   runApp(const QuizApp());
@@ -138,9 +137,9 @@ class _QuizAppState extends State<QuizApp> {
   WidgetStateProperty<Color?> checkAnswer(int answerIndex) {
     if (selectedAnswerIndex != -1) {
       if (questions[qNum]["answer"] == answerIndex) {
-        return const WidgetStatePropertyAll(Color.fromARGB(255, 85, 173, 88));
+        return const WidgetStatePropertyAll(Color.fromARGB(255, 109, 203, 74));
       } else if (answerIndex == selectedAnswerIndex) {
-        return const WidgetStatePropertyAll(Color.fromARGB(255, 238, 84, 73));
+        return const WidgetStatePropertyAll(Color.fromARGB(255, 232, 132, 110));
       } else {
         return const WidgetStatePropertyAll(null);
       }
@@ -221,7 +220,6 @@ class _QuizAppState extends State<QuizApp> {
                 height: 50,
               ),
               Container(
-                height: 120,
                 width: 400,
                 padding: const EdgeInsets.all(5),
                 decoration: BoxDecoration(
